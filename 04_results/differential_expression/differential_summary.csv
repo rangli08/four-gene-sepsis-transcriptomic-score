@@ -1,0 +1,4 @@
+cohort,model,n,n_case,n_control,n_genes,n_fdr_005
+GSE131761,case + title-derived batch proxy + age + sex,114,81,33,20725,1304
+GSE134347,case + age + sex,215,156,59,23207,4060
+GSE74224,case,105,74,31,13487,3822

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="416.16pt" height="191.808pt" viewBox="0 0 416.16 191.808" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>rang_lab reproducible workflow</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 191.808 
+L 416.16 191.808 
+L 416.16 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.2352 87.0336 
+L 91.5696 87.0336 
+L 91.5696 33.8112 
+L 15.2352 33.8112 
+z
+" clip-path="url(#p1d06de9bd0)" style="fill: #f3f5f7; stroke: #4c566a; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 119.6928 87.0336 
+L 196.0272 87.0336 
+L 196.0272 33.8112 
+L 119.6928 33.8112 
+z
+" clip-path="url(#p1d06de9bd0)" style="fill: #f3f5f7; stroke: #4c566a; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 224.1504 87.0336 
+L 300.4848 87.0336 
+L 300.4848 33.8112 
+L 224.1504 33.8112 
+z
+" clip-path="url(#p1d06de9bd0)" style="fill: #f3f5f7; stroke: #4c566a; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 328.608 87.0336 
+L 400.9248 87.0336 
+L 400.9248 33.8112 
+L 328.608 33.8112 
+z
+" clip-path="url(#p1d06de9bd0)" style="fill: #f3f5f7; stroke: #4c566a; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 119.6928 170.41536 
+L 196.0272 170.41536 
+L 196.0272 126.06336 
+L 119.6928 126.06336 
+z
+" clip-path="url(#p1d06de9bd0)" style="fill: #f3f5f7; stroke: #4c566a; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 224.1504 170.41536 
+L 300.4848 170.41536 
+L 300.4848 126.06336 
+L 224.1504 126.06336 
+z
+" clip-path="url(#p1d06de9bd0)" style="fill: #f3f5f7; stroke: #4c566a; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 328.608 170.41536 
+L 400.9248 170.41536 
+L 400.9248 126.06336 
+L 328.608 126.06336 
+z
+" clip-path="url(#p1d06de9bd0)" style="fill: #f3f5f7; stroke: #4c566a; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(35.727244 55.1979)">Development</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(41.063494 61.973494)">3 cohorts</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(43.310213 68.749087)">n = 434</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(133.023281 51.728212)">Cohort-wise limma</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(136.738125 58.503806)">Random-effects</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(139.354219 65.2794)">meta-analysis</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(127.3425 72.148462)">13,213 common genes</text>
+   </g>
+   <g id="text_3">
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(234.80385 55.032525)">397 strict candidates</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(227.961038 61.903181)">44 high-confidence genes</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(237.638381 68.84415)">38 higher / 6 lower</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(337.085775 55.077384)">228 compatible pairs</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(333.415463 61.876134)">2 non-overlapping pairs</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(336.586556 68.817103)">fixed four-gene score</text>
+   </g>
+   <g id="text_5">
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(136.519688 146.367501)">Algorithm check</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(130.67625 153.213407)">leave one cohort out</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(236.803069 142.979704)">External evaluation</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(227.631506 149.755297)">4 non-overlapping cohorts</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(252.225413 156.601204)">n = 523</text>
+   </g>
+   <g id="text_7">
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(339.755775 142.897016)">Paired comparison</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(345.5889 149.67261)">44-gene score</text>
+    <text style="font: 6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(332.086088 156.613579)">SeptiCyte reconstruction</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 93.571044 60.4224 
+Q 105.632267 60.4224 116.575457 60.4224 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+    <path d="M 113.775457 59.0224 
+L 116.575457 60.4224 
+L 113.775457 61.8224 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 198.028644 60.4224 
+Q 210.089867 60.4224 221.033057 60.4224 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+    <path d="M 218.233057 59.0224 
+L 221.033057 60.4224 
+L 218.233057 61.8224 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 302.486244 60.4224 
+Q 314.547467 60.4224 325.490657 60.4224 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+    <path d="M 322.690657 59.0224 
+L 325.490657 60.4224 
+L 322.690657 61.8224 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 364.903966 87.732772 
+Q 314.548424 106.547724 265.240196 124.971355 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+    <path d="M 268.353098 125.302778 
+L 265.240196 124.971355 
+L 267.373076 122.679887 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 302.486244 148.23936 
+Q 314.547467 148.23936 325.490657 148.23936 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+    <path d="M 322.690657 146.83936 
+L 325.490657 148.23936 
+L 322.690657 149.63936 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 157.86 89.029873 
+Q 157.86 106.545284 157.86 122.942661 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+    <path d="M 159.26 120.142661 
+L 157.86 122.942661 
+L 156.46 120.142661 
+" style="fill: none; stroke: #4c566a; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1d06de9bd0">
+   <rect x="7.2" y="7.2" width="401.76" height="177.408"/>
+  </clipPath>
+ </defs>
+</svg>

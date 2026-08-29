@@ -1,0 +1,10 @@
+{
+  "cohort": "GSE189400",
+  "analysis_unit": "one unique EARLI participant",
+  "case_labels": ["SepsisBSI", "Sepsisperiph"],
+  "control_labels": ["No-Sepsis"],
+  "expected_counts": {"case": 129, "control": 92, "total": 221},
+  "sample_rule": "Use only participants registered in the official family SOFT. Sum raw count columns sharing an eligible participant identifier before normalization.",
+  "expression_rule": "Remove malformed compound Ensembl rows, strip version suffixes, convert summed counts to log2(CPM + 1), and map stable Ensembl identifiers to approved gene symbols.",
+  "scoring_rule": "Calculate sample-wise percentile ranks across every retained gene; apply the development-derived four-gene pairs and high-confidence-gene directions without replacement or refitting."
+}

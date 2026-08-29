@@ -1,0 +1,13 @@
+gene_symbol	probe_id	entrez_id	ensembl_id	gene_name	mapping_source	present
+CEACAM4	A_33_P3265309	1089	ENSG00000105352	CEA cell adhesion molecule 4	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+IGHG1	A_23_P218126	3500	ENSG00000211896	immunoglobulin heavy constant gamma 1 (G1m marker)	raw_Agilent_SystematicName_to_org.Hs.eg.db_ENSEMBLTRANS	TRUE
+IGHG1	A_33_P3424591	3500	ENSG00000211896	immunoglobulin heavy constant gamma 1 (G1m marker)	raw_Agilent_SystematicName_to_org.Hs.eg.db_ENSEMBLTRANS	TRUE
+IL1R2	A_24_P63019	7850	ENSG00000115590	interleukin 1 receptor type 2	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+LAMP1	A_23_P162846	3916	ENSG00000185896	lysosome associated membrane protein 1	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+LCN2	A_23_P169437	3934	ENSG00000148346	lipocalin 2	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+LTF	A_23_P166848	4057	ENSG00000012223	lactotransferrin	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+MMP8	A_23_P24493	4317	ENSG00000118113	matrix metallopeptidase 8	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+OLFM4	A_24_P181254	10562	ENSG00000102837	olfactomedin 4	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+PLA2G7	A_23_P145096	7941	ENSG00000146070	phospholipase A2 group VII	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+PLAC8	A_24_P183128	51316	ENSG00000145287	placenta associated 8	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE
+PLAC8	A_33_P3241989	51316	ENSG00000145287	placenta associated 8	raw_Agilent_SystematicName_to_org.Hs.eg.db_REFSEQ	TRUE

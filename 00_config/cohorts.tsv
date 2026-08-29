@@ -1,0 +1,9 @@
+dataset	role	evidence_tier	expression_path	expression_format	specimen_platform	case_n	control_n	primary_control
+GSE131761	development	model_development	01_raw_data/development/GSE131761/expression_matrix.txt	GEO_series_matrix	Whole blood; Agilent GPL13497	81	33	Non-septic postsurgical shock
+GSE134347	development	model_development	01_raw_data/development/GSE134347/expression_matrix.txt	GEO_series_matrix	Blood leukocytes; Affymetrix HTA 2.0	156	59	Non-infectious critical illness
+GSE74224	development	model_development	01_raw_data/development/GSE74224/expression_matrix.txt	GEO_series_matrix	Whole blood; Affymetrix Exon 1.0 ST	74	31	Postsurgical infection-negative SIRS
+GSE236713	validation	external_validation	01_raw_data/validation/GSE236713/expression_matrix.txt.gz	GEO_series_matrix_gzip	Blood leukocytes; Agilent GPL17077	125	39	Day 1 OOHCA-SIRS
+GSE189400	validation	external_validation	01_raw_data/validation/GSE189400/expression_matrix.csv	RNA_seq_counts_csv	PAXgene whole blood; NovaSeq RNA-seq	129	92	No-sepsis critical illness
+GSE32707	validation	external_validation	01_raw_data/validation/GSE32707/expression_matrix.txt	non_normalized_microarray	Whole blood; Illumina HT-12 v4	48	20	Day 0 non-infectious SIRS
+GSE9960	validation	external_validation_cross_tissue_sensitivity	01_raw_data/validation/GSE9960/expression_matrix.txt	GEO_series_matrix	PBMC; Affymetrix GPL570	54	16	Non-infectious SIRS
+GSE28750	validation	related_cohort_cross_platform_sensitivity	01_raw_data/validation/GSE28750/expression_matrix.txt	GEO_series_matrix	PAXgene whole blood; Affymetrix GPL570	10	11	Post-surgical inflammation

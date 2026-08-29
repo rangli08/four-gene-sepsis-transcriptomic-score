@@ -1,0 +1,5 @@
+R >= 4.4
+Bioconductor: limma >= 3.66
+Bioconductor: GO.db
+Bioconductor: org.Hs.eg.db
+CRAN: data.table >= 1.17

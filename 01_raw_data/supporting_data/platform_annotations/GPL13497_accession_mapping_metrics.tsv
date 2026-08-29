@@ -1,0 +1,12 @@
+metric	value
+expression_feature_count	34127
+raw_noncontrol_unique_probe_count	34127
+direct_unique_accession_mapped_probes	27010
+direct_mapping_fraction	0.791455445834676
+legacy_only_fallback_probes	374
+combined_unique_mapped_probes	27384
+combined_mapping_fraction	0.802414510504879
+direct_legacy_overlap_probes_tested	16609
+direct_legacy_symbol_agreement_fraction	0.994822084412066
+septicyte_genes_present_of_4	4
+postsurgical_published_genes_present_of_6	6

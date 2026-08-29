@@ -1,0 +1,13 @@
+{
+  "cohort": "GSE28750",
+  "analysis_role": "related-cohort cross-platform sensitivity analysis; excluded from independent external random-effects summaries",
+  "overlap_note": "The participants overlap with the GSE74224 development cohort, as disclosed by the GSE74224 source publication. GSE28750 is therefore not treated as an independent external cohort.",
+  "analysis_unit": "one unique participant",
+  "specimen": "PAXgene whole blood",
+  "case_labels": ["SEPSIS"],
+  "control_labels": ["POST_SURGICAL"],
+  "expected_counts": {"case": 10, "control": 11, "total": 21, "healthy_not_in_primary_analysis": 20},
+  "sample_rule": "The primary comparison uses microbiology-supported sepsis and samples collected within 24 hours after major surgery. Healthy participants are excluded from the primary comparison.",
+  "expression_rule": "Use deposited normalized log2 series-matrix values, retain unambiguous GPL570 Entrez mappings, and average probes at gene level.",
+  "scoring_rule": "Calculate sample-wise percentile ranks across every retained gene. Use the 43 measurable high-confidence genes because GPL570 lacks ANKRD34B; do not impute or replace it."
+}

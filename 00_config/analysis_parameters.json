@@ -1,0 +1,23 @@
+{
+  "pipeline_version": "four_gene_multicohort_v1.0.0",
+  "development_cohorts": ["GSE131761", "GSE134347", "GSE74224"],
+  "validation_cohorts": ["GSE236713", "GSE189400", "GSE32707", "GSE9960", "GSE28750"],
+  "primary_external_cohorts": ["GSE236713", "GSE189400", "GSE32707", "GSE9960"],
+  "related_cohort_cross_platform_sensitivity_cohorts": ["GSE28750"],
+  "canonical_differential_method": "R limma with eBayes(trend=TRUE, robust=TRUE)",
+  "meta_analysis": "DerSimonian-Laird random effects on adjusted standardized effects",
+  "meta_fdr_family": "BH correction across every gene with at least one cohort estimate, followed by restriction to genes measured in all three development cohorts",
+  "base_bootstrap_replicates": 2000,
+  "external_bootstrap_replicates": 5000,
+  "high_confidence_gene_count": 44,
+  "primary_four_gene_formula": "rank(PRR11) - rank(GARRE1) + rank(FIG4) - rank(PLA2G7)",
+  "primary_four_gene_coefficients": {"PRR11": 1, "GARRE1": -1, "FIG4": 1, "PLA2G7": -1},
+  "septicyte_reconstructed_formula": "PLAC8 - PLA2G7 + LAMP1 - CEACAM4",
+  "expected_checkpoints": {
+    "common_gene_count": 13213,
+    "strict_candidate_count": 397,
+    "high_confidence_gene_count": 44,
+    "higher_in_sepsis": 38,
+    "lower_in_sepsis": 6
+  }
+}

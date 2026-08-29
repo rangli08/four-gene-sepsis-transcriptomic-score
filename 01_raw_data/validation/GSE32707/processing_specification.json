@@ -1,0 +1,10 @@
+{
+  "cohort": "GSE32707",
+  "analysis_unit": "one unique Day 0 participant",
+  "case_labels": ["Sepsis Day 0", "se/ARDS Day 0"],
+  "control_labels": ["SIRS Day 0"],
+  "expected_counts": {"case": 48, "control": 20, "total": 68, "arrays_before_subject_aggregation": 69},
+  "sample_rule": "Match raw AVG_Signal columns to the official family SOFT, exclude Day 7 and untreated arrays, and average the two Day 0 arrays from the single duplicated SIRS participant after label-blind normalization and gene aggregation.",
+  "expression_rule": "Apply log2 transformation and label-blind quantile normalization to all 144 arrays, map numeric Entrez identifiers from GPL10558, and average probes at gene level.",
+  "scoring_rule": "Calculate sample-wise percentile ranks across every retained gene; apply the development-derived four-gene pairs and high-confidence-gene directions without replacement or refitting."
+}

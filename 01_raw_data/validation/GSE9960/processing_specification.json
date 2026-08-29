@@ -1,0 +1,11 @@
+{
+  "cohort": "GSE9960",
+  "analysis_unit": "one unique critically ill participant",
+  "specimen": "peripheral blood mononuclear cells",
+  "case_labels": ["Sepsis"],
+  "control_labels": ["Control"],
+  "expected_counts": {"case": 54, "control": 16, "total": 70},
+  "sample_rule": "Use all deposited samples labelled Sepsis or non-infectious SIRS Control; do not select by pathogen subtype or original train-validation membership.",
+  "expression_rule": "Use deposited normalized log2 series-matrix values, retain unambiguous GPL570 Entrez mappings, and average probes at gene level.",
+  "scoring_rule": "Calculate sample-wise percentile ranks across every retained gene. Use the 43 measurable high-confidence genes because GPL570 lacks ANKRD34B; do not impute or replace it."
+}

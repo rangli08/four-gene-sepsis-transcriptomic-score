@@ -1,0 +1,11 @@
+gene_symbol	probe_id	entrez_id	gene_name	present
+IGHG1	A_23_P390209	3500	immunoglobulin heavy constant gamma 1 (G1m marker)	TRUE
+IGHG1	A_24_P161764	3500	immunoglobulin heavy constant gamma 1 (G1m marker)	TRUE
+IL1R2	A_24_P63019	7850	interleukin 1 receptor type 2	TRUE
+LAMP1	A_23_P162846	3916	lysosome associated membrane protein 1	TRUE
+LCN2	A_23_P169437	3934	lipocalin 2	TRUE
+LTF	A_23_P166848	4057	lactotransferrin	TRUE
+MMP8	A_23_P24493	4317	matrix metallopeptidase 8	TRUE
+OLFM4	A_24_P181254	10562	olfactomedin 4	TRUE
+PLA2G7	A_23_P145096	7941	phospholipase A2 group VII	TRUE
+PLAC8	A_24_P183128	51316	placenta associated 8	TRUE

@@ -1,0 +1,11 @@
+metric	value
+expression_feature_count	34127
+raw_noncontrol_unique_probe_count	34127
+expression_ids_present_in_package_keys	18561
+unique_one_symbol_mapped_expression_features	16983
+unique_symbol_mapping_fraction	0.497641163887831
+raw_accession_probes_tested	30240
+raw_accession_exact_match_count	16424
+raw_accession_exact_match_fraction	0.543121693121693
+critical_genes_present	9
+critical_genes_expected	10

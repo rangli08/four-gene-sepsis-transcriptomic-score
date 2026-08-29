@@ -1,0 +1,8 @@
+metric	value
+raw_total_features	62976
+raw_noncontrol_unique_probes	50599
+unique_accession_mapped_probes	30768
+unique_accession_mapping_fraction	0.608075258404316
+septicyte_genes_present_of_4	4
+postsurgical_genes_present_of_6	6
+locked_meta_genes_present_of_44	44

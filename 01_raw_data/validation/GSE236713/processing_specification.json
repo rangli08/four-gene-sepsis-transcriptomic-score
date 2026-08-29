@@ -1,0 +1,10 @@
+{
+  "cohort": "GSE236713",
+  "analysis_unit": "one Day 1 sample per unique participant",
+  "case_definition": "abdominal or pulmonary sepsis",
+  "control_definition": "infection-negative out-of-hospital cardiac-arrest-associated SIRS",
+  "expected_counts": {"case": 125, "control": 39, "total": 164},
+  "sample_rule": "Retain Day 1 samples with a primary binary label and reject duplicated participant identifiers.",
+  "expression_rule": "Use the deposited series-matrix expression values and the validated GPL17077 probe-to-gene mapping; average unambiguous probes at gene level.",
+  "scoring_rule": "Calculate sample-wise percentile ranks across every mapped gene; apply the development-derived four-gene pairs and high-confidence-gene directions without replacement or refitting."
+}
