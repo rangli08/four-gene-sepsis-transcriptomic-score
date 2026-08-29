@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Four-gene sepsis transcriptomic score"
+type: software
+authors:
+  - family-names: "Li"
+    given-names: "Rang"
+    email: "rang.li08@foxmail.com"
+version: 1.0.0
+date-released: 2026-08-29
+repository-code: "https://github.com/rangli08/four-gene-sepsis-transcriptomic-score"
+url: "https://github.com/rangli08/four-gene-sepsis-transcriptomic-score"
+license: MIT
+keywords:
+  - sepsis
+  - transcriptomics
+  - gene expression
+  - biomarker
+  - meta-analysis
+  - external validation
+abstract: >-
+  Reproducible software and machine-readable outputs for a public-data
+  multicohort analysis that derives and evaluates a four-gene within-sample
+  rank score for distinguishing sepsis from non-infectious critical illness.
